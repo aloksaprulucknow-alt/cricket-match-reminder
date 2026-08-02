@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CricketDashboard/CricketDashboard.csproj" />
+  <Project Path="CricketScheduler/CricketScheduler.csproj" />
+</Solution>
